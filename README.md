@@ -32,6 +32,10 @@
 
 ## Ansible Galaxy roles:
 https://galaxy.ansible.com/ui/standalone/namespaces/27752/
+https://galaxy.ansible.com/ui/standalone/roles/darrenlavery91/nginx/
+https://galaxy.ansible.com/ui/standalone/roles/darrenlavery91/jenkins_windows/
+https://galaxy.ansible.com/ui/standalone/roles/darrenlavery91/ubuntu_upgrade/
+https://galaxy.ansible.com/ui/standalone/roles/darrenlavery91/pve7to8/
 
 ## 📕 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
